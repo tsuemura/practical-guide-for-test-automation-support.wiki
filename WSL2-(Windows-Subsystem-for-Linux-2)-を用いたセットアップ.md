@@ -29,6 +29,13 @@ sudo apt update -y && sudo apt upgrade -y
 
 `sudo` は、Linuxで管理者権限でコマンドを実行するために使います。パスワードが求められるので、上記で設定したLinux用のパスワードを使ってください。
 
+## ロケールの変更
+
+ハンズオンには日付入力を行う箇所がありますが、日付フォーマットはOSの設定の影響を受けます。また、WindowsとLinuxの設定は異なるので、Windows側だけでなく、Linux側でも日付を設定しておく必要があります。
+以下のサイトを参考に、ロケールを日本に設定してください。
+
+https://note.com/hiro20180901/n/n7be2d3f5c58a
+
 ## 参考
 
 - WSL開発環境をセットアップする https://learn.microsoft.com/ja-jp/windows/wsl/setup/environment
